@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Página con Acceso por Contraseña</title>
+    <style>
+        body {
+            background-color: black;
+            color: white;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 20px;
+        }
+
+        img {
+            max-width: 300px;
+            margin-bottom: 20px;
+        }
+
+        .boton {
+            display: block;
+            width: 260px;
+            margin: 10px auto;
+            padding: 12px;
+            background-color: #007BFF;
+            color: white;
+            text-decoration: none;
+            font-size: 18px;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        .boton:hover {
+            background-color: #0056b3;
+        }
+    </style>
+
+    <script>
+        // Contraseñas asignadas a cada botón
+        const accesos = [
+            { pass: "clave1", link: "https://link1.com" },
+            { pass: "clave2", link: "https://link2.com" },
+            { pass: "clave3", link: "https://link3.com" },
+            { pass: "clave4", link: "https://link4.com" },
+            { pass: "clave5", link: "https://link5.com" },
+            { pass: "clave6", link: "https://link6.com" },
+            { pass: "clave7", link: "https://link7.com" },
+            { pass: "clave8", link: "https://link8.com" },
+            { pass: "clave9", link: "https://link9.com" },
+            { pass: "clave10", link: "https://link10.com" }
+        ];
+
+        function abrir(i) {
+            let ingreso = prompt("Ingrese la contraseña:");
+            if (ingreso === accesos[i].pass) {
+                window.location.href = accesos[i].link;
+            } else {
+                alert("Contraseña incorrecta");
+            }
+        }
+    </script>
+</head>
+
+<body>
+
+    <h1>Página con acceso protegido</h1>
+
+    <img src="TU_IMAGEN.jpg" alt="Imagen">
+
+    <!-- BOTONES -->
+    <button class="boton" onclick="abrir(0)">Acceso 1</button>
+    <button class="boton" onclick="abrir(1)">Acceso 2</button>
+    <button class="boton" onclick="abrir(2)">Acceso 3</button>
+    <button class="boton" onclick="abrir(3)">Acceso 4</button>
+    <button class="boton" onclick="abrir(4)">Acceso 5</button>
+    <button class="boton" onclick="abrir(5)">Acceso 6</button>
+    <button class="boton" onclick="abrir(6)">Acceso 7</button>
+    <button class="boton" onclick="abrir(7)">Acceso 8</button>
+    <button class="boton" onclick="abrir(8)">Acceso 9</button>
+    <button class="boton" onclick="abrir(9)">Acceso 10</button>
+
+</body>
+</html>
